@@ -1,5 +1,5 @@
-* [Home](.)
+* [Home](Home)
   * [Building](Building)
   * [Commands](Commands)
-    * [doctor](Commands/doctor)
+    * [doctor](doctor)
 
