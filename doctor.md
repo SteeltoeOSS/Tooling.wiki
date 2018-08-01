@@ -1,5 +1,8 @@
-## `doctor`
+## Usage: `steeltoe doctor`
 
-Usage: `steeltoe doctor`
+## Example
 
-Description: Run a health check on your Steeltoe development environment
+```
+> steeltoe doctor
+checking dotnet, found version 2.1.302
+```
