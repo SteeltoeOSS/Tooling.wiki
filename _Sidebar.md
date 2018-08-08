@@ -1,5 +1,6 @@
 * [Home](Home)
   * [Examples](Examples)
-  * [Commands](Commands)
+  * Commands]
     * [doctor](doctor)
+    * [target](target)
 
