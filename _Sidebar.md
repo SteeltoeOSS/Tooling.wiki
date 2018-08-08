@@ -1,7 +1,7 @@
 * [Home](Home)
   * [Examples](Examples)
   * Commands
-    * Target management
+    * Target
       * [set-target](set-target)
     * Utility
     * [doctor](doctor)
