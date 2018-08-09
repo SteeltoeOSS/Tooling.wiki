@@ -1,12 +1,12 @@
 In this example, a [Cloud Foundry Config Server](https://github.com/cloudfoundry/config-server) service is defined and subsequently deployed to a [Cloud Foundry](https://www.cloudfoundry.org/) instance.
 
-* Create a Cloud Foundry Config Server name "MyConfigServer"
-```
-> steeltoe create-service MyConfigServer cloud-foundry-config-server
-```
 * Set the deployment target to Cloud Foundry
 ```
 > steeltoe set-target MyConfigServer cloud-foundry
+```
+* Create a Cloud Foundry Config Server name "MyConfigServer"
+```
+> steeltoe create-service MyConfigServer cloud-foundry-config-server
 ```
 * Start the Cloud Foundry Config Server
 ```
