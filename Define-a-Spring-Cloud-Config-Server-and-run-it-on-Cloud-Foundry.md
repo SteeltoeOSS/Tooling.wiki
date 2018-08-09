@@ -1,27 +1,16 @@
-In this example, a [Cloud Foundry Config Server](https://github.com/cloudfoundry/config-server) service is defined and subsequently deployed to a [Cloud Foundry](https://www.cloudfoundry.org/) instance.
+In this example:
+* the target deployment environment is set to Cloud Foundry
+* A [Cloud Foundry Config Server](https://github.com/cloudfoundry/config-server) service named _MyConfigServer_ is defined
+* The service _MyConfigServer_ is started
+* The status of service _MyConfigServer_ is checked
+* The service _MyConfigServer_ is stopped
+* The service _MyConfigServer_ is undefined
 
-* Set the deployment target to Cloud Foundry
 ```
-> steeltoe set-target cloud-foundry
-```
-* Create the Cloud Foundry Config Server named _MyConfigServer_
-```
-> steeltoe create-service MyConfigServer cloud-foundry-config-server
-```
-* Start _MyConfigServer_
-```
+> steeltoe set-target cloud-foundry   
+> steeltoe define-service MyConfigServer cloud-foundry-config-server
 > steeltoe start-service MyConfigServer
-```
-* Check _MyConfigServer_ status
-```
 > steeltoe check-service MyConfigServer
-```
-* Stop _MyConfigServer_
-```
 > steeltoe stop-service MyConfigServer
+> steeltoe undefine-service MyConfigServer
 ```
-* Delete "MyConfigServer"
-```
-> steeltoe delete-service MyConfigServer
-```
-
