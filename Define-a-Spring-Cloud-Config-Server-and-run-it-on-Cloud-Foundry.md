@@ -4,23 +4,23 @@ In this example, a [Cloud Foundry Config Server](https://github.com/cloudfoundry
 ```
 > steeltoe set-target cloud-foundry
 ```
-* Create a Cloud Foundry Config Server name "MyConfigServer"
+* Create the Cloud Foundry Config Server named _MyConfigServer_
 ```
 > steeltoe create-service MyConfigServer cloud-foundry-config-server
 ```
-* Start the Cloud Foundry Config Server
+* Start _MyConfigServer_
 ```
 > steeltoe start-service MyConfigServer
 ```
-* Check the Cloud Foundry Config Server status
+* Check _MyConfigServer_ status
 ```
 > steeltoe check-service MyConfigServer
 ```
-* Stop the Cloud Foundry Config Server
+* Stop _MyConfigServer_
 ```
 > steeltoe stop-service MyConfigServer
 ```
-* Undefine a Cloud Foundry Config Server
+* Delete "MyConfigServer"
 ```
 > steeltoe delete-service MyConfigServer
 ```
