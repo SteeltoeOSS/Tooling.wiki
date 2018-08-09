@@ -2,7 +2,7 @@ In this example, a [Cloud Foundry Config Server](https://github.com/cloudfoundry
 
 * Set the deployment target to Cloud Foundry
 ```
-> steeltoe set-target MyConfigServer cloud-foundry
+> steeltoe set-target cloud-foundry
 ```
 * Create a Cloud Foundry Config Server name "MyConfigServer"
 ```
