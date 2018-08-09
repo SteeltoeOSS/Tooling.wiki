@@ -10,5 +10,5 @@
       * [list-services](list-services)
       * [start-service](start-service)
       * [stop-service](stop-service)
-      * [status-service](status-service)
+      * [check-service](check-service)
 
