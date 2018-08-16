@@ -8,7 +8,7 @@ In this example:
 
 ```
 > steeltoe set-target cloud-foundry   
-> steeltoe add-service MyConfigServer -s cloud-foundry-config-server
+> steeltoe add-service MyConfigServer -t cloud-foundry-config-server
 > steeltoe start-service MyConfigServer
 > steeltoe check-service MyConfigServer
 > steeltoe stop-service MyConfigServer
